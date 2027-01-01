@@ -1,4 +1,3 @@
-
 #Agile Team Mini Project
 ##Project Description
 This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
@@ -13,21 +12,21 @@ Web Application
 - Individual Project: Mohak
 
 ##Tools Used
--GitHub
--Agile Board
--Markdown
+- GitHub
+- Agile Board
+- Markdown
 
 ##Technologies
--HTML
--CSS
--JavaScript
+- HTML
+- CSS
+- JavaScript
 
 ##Branching Strategy
--main: Stable code
--feature branches: Individual feature development
+- main: Stable code
+- feature branches: Individual feature development
 
 ##Project Features
--Student Login
--Add Tasks
--Manage Tasks
--Dashboard
+- Student Login
+- Add Tasks
+- Manage Tasks
+- Dashboard
