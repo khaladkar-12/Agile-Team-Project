@@ -1,31 +1,31 @@
-#Agile Team Mini Project
-##Project Description
+# Agile Team Mini Project
+## Project Description
 This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
 
-##Project Title
+## Project Title
 Student Task Manager
 
-##Project Domain
+## Project Domain
 Web Application
 
-##Team Members
+## Team Members
 - Individual Project: Mohak
 
-##Tools Used
+## Tools Used
 - GitHub
 - Agile Board
 - Markdown
 
-##Technologies
+## Technologies
 - HTML
 - CSS
 - JavaScript
 
-##Branching Strategy
+## Branching Strategy
 - main: Stable code
 - feature branches: Individual feature development
 
-##Project Features
+## Project Features
 - Student Login
 - Add Tasks
 - Manage Tasks
